@@ -318,7 +318,7 @@ void main() {
       expect(find.text('Nuevo viaje'), findsOneWidget); // FAB → create
       await tester.longPress(find.text('Casa'));
       await settle(tester);
-      expect(find.text('¿Eliminar "Casa"?'), findsOneWidget);
+      expect(find.text('¿Eliminar «Casa»?'), findsOneWidget);
       await tester.tap(find.text('Cancelar'));
       await settle(tester);
       expect(find.text('Casa'), findsOneWidget);

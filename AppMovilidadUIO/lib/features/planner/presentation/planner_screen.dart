@@ -51,7 +51,7 @@ class PlannerScreen extends ConsumerWidget {
                 onTap: () => context.push(prepareGoToPlace(ref, p.asPlace)),
                 onLongPress: () => confirmDelete(
                   context,
-                  title: '¿Eliminar "${p.label}"?',
+                  title: '¿Eliminar «${p.label}»?',
                   message: 'Se quitará de tus lugares guardados.',
                   toast: 'Lugar eliminado',
                   onDelete: () =>
