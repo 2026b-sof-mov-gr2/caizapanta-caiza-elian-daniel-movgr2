@@ -112,7 +112,6 @@ void main() {
     expect(modes.difference({TransitMode.metro}), isNotEmpty);
   });
 
-  // A key user: "I take the Alborada from Comité del Pueblo to the EPN".
   test('Comité del Pueblo -> EPN offers the Alborada bus', () async {
     // Alborada terminal in Comité del Pueblo (OSM relation 6426000).
     const comite = LatLng(-0.1215, -78.4660);
